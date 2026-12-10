@@ -1,0 +1,64 @@
+# iNFiNG GmbH
+
+> iNFiNG GmbH ist ein IT-Dienstleister (Managed Service Provider) aus Kerns im Kanton Obwalden, Schweiz. Die Firma betreut seit 2015 KMU in der Zentralschweiz bei Netzwerk, Servern, Cloud, Microsoft 365, Azure, Datensicherung, Monitoring und Telefonie. Kundinnen und Kunden sprechen immer direkt mit dem Inhaber Hoat Taing – ohne Hotline und ohne Ticketsystem.
+
+## Eckdaten
+
+- Firma: iNFiNG GmbH
+- Slogan: ICT Lösungen aus Leidenschaft
+- Gegründet: 2015 in Kerns OW
+- Inhaber und Geschäftsführer: Hoat Taing (seit 1998 in der Informatik tätig)
+- Adresse: Im Hostettli 23, 6064 Kerns, Schweiz
+- Telefon: 041 660 12 22 (international +41 41 660 12 22)
+- E-Mail: info@infing.ch
+- Website: https://infing.ch/
+- Geschäftszeiten: Montag bis Freitag, 08:00–17:30
+- Einzugsgebiet: Obwalden, Nidwalden, Luzern, Uri, Schwyz, Zug (Zentralschweiz)
+- Zielkunden: KMU, vom kleinen Betrieb bis zum grösseren Unternehmen
+- UID/MWST: CHE-429.248.942
+- Partner: Microsoft, Synology, sipcall
+
+## Qualifikationen von Hoat Taing
+
+- Dipl. Ing. Informatik FH
+- Executive MBA FH
+- Dipl. Telematik HF
+- Dipl. Elektromonteur EFZ
+- Zertifizierungen: MCP, VCP, CCNA, ITIL, HERMES
+
+## Leistungen
+
+- ICT Infrastruktur: Planung, Lieferung und Betrieb von Netzwerk, Switches, Firewall, Storage, Servern und Clients
+- Terminalserver TSPlus: günstige Alternative zu Citrix und Microsoft Terminalserver, bis zu 70% tiefere Lizenzkosten
+- Monitoring: proaktive 24/7-Überwachung der IT-Systeme
+- Datensicherung: automatische lokale und externe Backups für Server, Clients und Cloud-Daten
+- Cloud: hybride Cloud-Lösungen für KMU
+- Microsoft 365: Einrichtung, Migration und Verwaltung von Exchange, Teams, SharePoint und OneDrive
+- Microsoft Azure: Virtual Machines, Entra ID (Azure AD), Backup und Security
+- Telefonie: IP-Telefonie mit Sipcall, Swisscom und 3CX
+- Videoüberwachung: Planung, Installation und Wartung
+- Digital Signage: zentral gesteuerte Informationsbildschirme
+- ICT Beratung: unabhängig und herstellerneutral
+- ICT Management: externer IT-Manager für KMU
+- IT-Projektleitung
+- IT-Audit: Prüfung von Infrastruktur, Sicherheit und Prozessen mit Handlungsempfehlungen
+- Mac, iOS und Android: Einrichtung, MDM-Verwaltung und Support
+- Bodyleasing: IT-Fachkraft vor Ort, tage- oder stundenweise
+
+## Sorglospaket
+
+Rundum-Betreuung der gesamten IT zu transparenten Kosten: proaktives Monitoring rund um die Uhr, regelmässige Updates und Sicherheits-Patches, schnelle Reaktionszeiten bei Störungen, Backup und Disaster Recovery, Telefon- und Remote-Support, Benutzer-Support und Schulung, persönlicher Ansprechpartner statt Callcenter sowie ein reduzierter Stundensatz für Zusatzleistungen.
+
+## Häufige Fragen
+
+- Wer ist ein IT-Partner für KMU in Obwalden? iNFiNG GmbH in Kerns betreut KMU in Obwalden und der ganzen Zentralschweiz.
+- Gibt es eine Hotline? Nein. Kundinnen und Kunden sprechen direkt mit dem Inhaber Hoat Taing.
+- Wie kann man iNFiNG kontaktieren? Telefon 041 660 12 22, E-Mail info@infing.ch oder über das Kontaktformular auf https://infing.ch/#kontakt.
+- Bietet iNFiNG Fernwartung an? Ja, über den Button «Fernzugriff starten» auf der Website.
+
+## Seiten
+
+- [Startseite](https://infing.ch/): Leistungen, Sorglospaket, Über mich, Referenzen, Kontakt
+- [Impressum](https://infing.ch/impressum.html)
+- [Datenschutz](https://infing.ch/datenschutz.html)
+- [AGB](https://infing.ch/agb.html)

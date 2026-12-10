@@ -4,12 +4,20 @@
 
 infing.ch {
 	root * /usr/share/caddy
+	encode zstd gzip
+	@assets path *.jpg *.png *.pdf
+	header @assets Cache-Control "public, max-age=604800"
+	header /llms.txt Content-Type "text/plain; charset=utf-8"
 	file_server
 	try_files {path} {path}.html /index.html
 }
 
 http://:80 {
 	root * /usr/share/caddy
+	encode zstd gzip
+	@assets path *.jpg *.png *.pdf
+	header @assets Cache-Control "public, max-age=604800"
+	header /llms.txt Content-Type "text/plain; charset=utf-8"
 	file_server
 	try_files {path} {path}.html /index.html
 }
