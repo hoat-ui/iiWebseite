@@ -21,3 +21,12 @@ http://:80 {
 	file_server
 	try_files {path} {path}.html /index.html
 }
+
+assistent.infing.ch {
+	handle /openai-webhook* {
+		reverse_proxy voice:8080
+	}
+	handle {
+		reverse_proxy assistent:80
+	}
+}
