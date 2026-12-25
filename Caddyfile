@@ -30,3 +30,17 @@ assistent.infing.ch {
 		reverse_proxy assistent:80
 	}
 }
+
+# --- AMRA (amramate.com) ---
+amramate.com {
+	root * /usr/share/caddy/amra
+	encode zstd gzip
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=604800"
+	file_server
+}
+
+# auto_https disable_redirects ist global gesetzt, darum hier von Hand umleiten
+www.amramate.com, http://amramate.com, http://www.amramate.com {
+	redir https://amramate.com{uri} permanent
+}
