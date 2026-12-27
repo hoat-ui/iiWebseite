@@ -44,3 +44,10 @@ amramate.com {
 www.amramate.com, http://amramate.com, http://www.amramate.com {
 	redir https://amramate.com{uri} permanent
 }
+
+# --- Mieten und Nebenkosten (Projekt «mieten», eigenes Microsoft-Login in der App) ---
+mieten.wohnae.ch {
+	reverse_proxy mieten:8080 {
+		flush_interval -1
+	}
+}
